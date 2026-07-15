@@ -1,0 +1,234 @@
+Stock In ID	Date	Product ID	Product Name	Quantity In	Remarks
+SI-001	2026-01-03	FMCG060		91	Urgent restock
+SI-002	2026-01-03	FMCG090		125	Bulk purchase
+SI-003	2026-01-04	FMCG058		158	Bulk purchase
+SI-004	2026-01-06	FMCG038		109	Urgent restock
+SI-005	2026-01-08	FMCG088		182	New batch received
+SI-006	2026-01-09	FMCG105		246	Urgent restock
+SI-007	2026-01-10	FMCG018		92	Seasonal stock
+SI-008	2026-01-12	FMCG070		139	Emergency restock
+SI-009	2026-01-13	FMCG003		91	Emergency restock
+SI-010	2026-01-13	FMCG035		44	
+SI-011	2026-01-15	FMCG045		104	Seasonal stock
+SI-012	2026-01-15	FMCG006		40	Seasonal stock
+SI-013	2026-01-15	FMCG028		49	Emergency restock
+SI-014	2026-01-15	FMCG082		87	Monthly replenishment
+SI-015	2026-01-16	FMCG063		57	Bulk purchase
+SI-016	2026-01-16	FMCG089		50	Supplier delivery
+SI-017	2026-01-16	FMCG090		125	Regular restock
+SI-018	2026-01-17	FMCG109		108	Bulk purchase
+SI-019	2026-01-17	FMCG013		69	Supplier delivery
+SI-020	2026-01-18	FMCG035		46	Monthly replenishment
+SI-021	2026-01-20	FMCG007		103	Bulk purchase
+SI-022	2026-01-20	FMCG101		113	Supplier delivery
+SI-023	2026-01-20	FMCG103		40	Promotional stock
+SI-024	2026-01-20	FMCG017		175	Emergency restock
+SI-025	2026-01-20	FMCG013		71	Weekly delivery
+SI-026	2026-01-21	FMCG061		119	Supplier delivery
+SI-027	2026-01-21	FMCG055		53	
+SI-028	2026-01-22	FMCG085		171	Seasonal stock
+SI-029	2026-01-24	FMCG042		124	
+SI-030	2026-01-26	FMCG094		93	
+SI-031	2026-01-26	FMCG076		54	
+SI-032	2026-01-26	FMCG027		80	
+SI-033	2026-01-26	FMCG049		65	Urgent restock
+SI-034	2026-01-27	FMCG104		114	New batch received
+SI-035	2026-01-28	FMCG050		133	Supplier delivery
+SI-036	2026-01-28	FMCG068		215	Regular restock
+SI-037	2026-01-29	FMCG079		100	Seasonal stock
+SI-038	2026-01-31	FMCG002		77	Monthly replenishment
+SI-039	2026-02-01	FMCG082		87	Seasonal stock
+SI-040	2026-02-03	FMCG071		40	Promotional stock
+SI-041	2026-02-03	FMCG036		54	Bulk purchase
+SI-042	2026-02-04	FMCG012		140	Monthly replenishment
+SI-043	2026-02-04	FMCG041		35	New batch received
+SI-044	2026-02-04	FMCG015		73	
+SI-045	2026-02-05	FMCG099		57	Regular restock
+SI-046	2026-02-06	FMCG033		81	Weekly delivery
+SI-047	2026-02-07	FMCG104		114	Urgent restock
+SI-048	2026-02-10	FMCG026		85	Promotional stock
+SI-049	2026-02-10	FMCG050		133	Urgent restock
+SI-050	2026-02-10	FMCG064		188	Seasonal stock
+SI-051	2026-02-13	FMCG085		171	Regular restock
+SI-052	2026-02-14	FMCG015		73	Seasonal stock
+SI-053	2026-02-15	FMCG030		190	Seasonal stock
+SI-054	2026-02-15	FMCG074		249	Promotional stock
+SI-055	2026-02-16	FMCG019		120	Monthly replenishment
+SI-056	2026-02-16	FMCG036		54	
+SI-057	2026-02-16	FMCG082		87	
+SI-058	2026-02-17	FMCG072		75	Supplier delivery
+SI-059	2026-02-17	FMCG016		82	Promotional stock
+SI-060	2026-02-19	FMCG111		93	Emergency restock
+SI-061	2026-02-19	FMCG114		184	Bulk purchase
+SI-062	2026-02-20	FMCG023		101	
+SI-063	2026-02-21	FMCG091		231	Regular restock
+SI-064	2026-02-21	FMCG025		87	Weekly delivery
+SI-065	2026-02-22	FMCG086		133	Weekly delivery
+SI-066	2026-02-22	FMCG089		50	Seasonal stock
+SI-067	2026-02-22	FMCG054		94	Promotional stock
+SI-068	2026-02-23	FMCG052		122	Regular restock
+SI-069	2026-02-23	FMCG065		150	Emergency restock
+SI-070	2026-02-23	FMCG107		139	Supplier delivery
+SI-071	2026-02-23	FMCG029		100	Seasonal stock
+SI-072	2026-02-24	FMCG116		72	Monthly replenishment
+SI-073	2026-02-24	FMCG092		78	
+SI-074	2026-02-24	FMCG093		103	Supplier delivery
+SI-075	2026-02-24	FMCG034		110	
+SI-076	2026-02-24	FMCG008		62	Promotional stock
+SI-077	2026-02-25	FMCG074		249	New batch received
+SI-078	2026-02-25	FMCG077		86	Urgent restock
+SI-079	2026-02-25	FMCG027		80	Weekly delivery
+SI-080	2026-02-25	FMCG062		259	Monthly replenishment
+SI-081	2026-02-25	FMCG072		75	Emergency restock
+SI-082	2026-02-26	FMCG054		93	New batch received
+SI-083	2026-02-27	FMCG108		39	Monthly replenishment
+SI-084	2026-02-27	FMCG092		78	
+SI-085	2026-02-28	FMCG115		111	Promotional stock
+SI-086	2026-03-01	FMCG081		248	Emergency restock
+SI-087	2026-03-02	FMCG060		91	Promotional stock
+SI-088	2026-03-03	FMCG089		52	Urgent restock
+SI-089	2026-03-05	FMCG096		48	Regular restock
+SI-090	2026-03-05	FMCG037		192	
+SI-091	2026-03-05	FMCG057		146	Bulk purchase
+SI-092	2026-03-05	FMCG053		80	
+SI-093	2026-03-07	FMCG014		53	Emergency restock
+SI-094	2026-03-07	FMCG055		53	Regular restock
+SI-095	2026-03-07	FMCG112		55	Bulk purchase
+SI-096	2026-03-07	FMCG067		243	Bulk purchase
+SI-097	2026-03-08	FMCG041		33	Emergency restock
+SI-098	2026-03-08	FMCG095		101	New batch received
+SI-099	2026-03-09	FMCG076		52	Weekly delivery
+SI-100	2026-03-10	FMCG009		45	
+SI-101	2026-03-10	FMCG076		52	New batch received
+SI-102	2026-03-10	FMCG013		69	Monthly replenishment
+SI-103	2026-03-11	FMCG107		138	Regular restock
+SI-104	2026-03-12	FMCG043		232	Monthly replenishment
+SI-105	2026-03-12	FMCG005		95	Promotional stock
+SI-106	2026-03-14	FMCG030		189	New batch received
+SI-107	2026-03-15	FMCG021		113	Emergency restock
+SI-108	2026-03-16	FMCG011		103	Weekly delivery
+SI-109	2026-03-18	FMCG111		93	
+SI-110	2026-03-20	FMCG098		195	Monthly replenishment
+SI-111	2026-03-20	FMCG097		263	Monthly replenishment
+SI-112	2026-03-20	FMCG080		111	Seasonal stock
+SI-113	2026-03-21	FMCG096		49	Promotional stock
+SI-114	2026-03-21	FMCG091		231	Bulk purchase
+SI-115	2026-03-21	FMCG100		54	Monthly replenishment
+SI-116	2026-03-22	FMCG004		136	Bulk purchase
+SI-117	2026-03-22	FMCG051		65	
+SI-118	2026-03-23	FMCG047		50	Bulk purchase
+SI-119	2026-03-23	FMCG103		39	Emergency restock
+SI-120	2026-03-23	FMCG106		59	Regular restock
+SI-121	2026-03-25	FMCG028		48	Bulk purchase
+SI-122	2026-03-25	FMCG106		59	Supplier delivery
+SI-123	2026-03-26	FMCG112		55	Urgent restock
+SI-124	2026-03-26	FMCG050		134	New batch received
+SI-125	2026-03-27	FMCG048		177	Regular restock
+SI-126	2026-03-27	FMCG100		54	Regular restock
+SI-127	2026-03-28	FMCG111		94	New batch received
+SI-128	2026-03-30	FMCG103		39	Promotional stock
+SI-129	2026-03-30	FMCG072		76	Bulk purchase
+SI-130	2026-03-31	FMCG031		258	Seasonal stock
+SI-131	2026-04-01	FMCG115		111	Urgent restock
+SI-132	2026-04-02	FMCG109		108	
+SI-133	2026-04-02	FMCG020		97	Urgent restock
+SI-134	2026-04-04	FMCG053		79	Supplier delivery
+SI-135	2026-04-05	FMCG087		219	Monthly replenishment
+SI-136	2026-04-05	FMCG059		198	Promotional stock
+SI-137	2026-04-07	FMCG004		136	New batch received
+SI-138	2026-04-08	FMCG055		55	Bulk purchase
+SI-139	2026-04-08	FMCG083		33	Urgent restock
+SI-140	2026-04-08	FMCG015		74	Promotional stock
+SI-141	2026-04-09	FMCG099		57	New batch received
+SI-142	2026-04-09	FMCG016		81	Bulk purchase
+SI-143	2026-04-12	FMCG034		110	Regular restock
+SI-144	2026-04-14	FMCG005		95	Emergency restock
+SI-145	2026-04-16	FMCG036		54	
+SI-146	2026-04-17	FMCG023		102	Regular restock
+SI-147	2026-04-18	FMCG006		42	Supplier delivery
+SI-148	2026-04-19	FMCG037		192	Urgent restock
+SI-149	2026-04-20	FMCG049		65	Promotional stock
+SI-150	2026-04-22	FMCG053		79	Supplier delivery
+SI-151	2026-04-23	FMCG081		249	Bulk purchase
+SI-152	2026-04-24	FMCG051		67	Monthly replenishment
+SI-153	2026-04-25	FMCG108		39	Promotional stock
+SI-154	2026-04-25	FMCG068		216	New batch received
+SI-155	2026-04-25	FMCG102		211	New batch received
+SI-156	2026-04-26	FMCG001		58	Weekly delivery
+SI-157	2026-05-01	FMCG020		96	Regular restock
+SI-158	2026-05-01	FMCG084		244	Bulk purchase
+SI-159	2026-05-02	FMCG073		215	Monthly replenishment
+SI-160	2026-05-03	FMCG071		39	Regular restock
+SI-161	2026-05-03	FMCG093		103	Bulk purchase
+SI-162	2026-05-03	FMCG100		54	Promotional stock
+SI-163	2026-05-04	FMCG001		60	Promotional stock
+SI-164	2026-05-04	FMCG071		39	Supplier delivery
+SI-165	2026-05-04	FMCG098		194	Seasonal stock
+SI-166	2026-05-04	FMCG018		92	Regular restock
+SI-167	2026-05-04	FMCG021		114	
+SI-168	2026-05-04	FMCG078		191	
+SI-169	2026-05-05	FMCG001		58	Bulk purchase
+SI-170	2026-05-05	FMCG010		248	Urgent restock
+SI-171	2026-05-06	FMCG009		45	Seasonal stock
+SI-172	2026-05-07	FMCG109		110	Regular restock
+SI-173	2026-05-08	FMCG042		124	Urgent restock
+SI-174	2026-05-08	FMCG032		170	Monthly replenishment
+SI-175	2026-05-09	FMCG041		33	Seasonal stock
+SI-176	2026-05-09	FMCG039		269	Bulk purchase
+SI-177	2026-05-09	FMCG066		214	Weekly delivery
+SI-178	2026-05-09	FMCG080		112	Promotional stock
+SI-179	2026-05-10	FMCG110		169	
+SI-180	2026-05-10	FMCG046		202	Urgent restock
+SI-181	2026-05-11	FMCG096		48	New batch received
+SI-182	2026-05-12	FMCG022		68	Regular restock
+SI-183	2026-05-13	FMCG047		50	New batch received
+SI-184	2026-05-14	FMCG024		238	Promotional stock
+SI-185	2026-05-17	FMCG115		113	Seasonal stock
+SI-186	2026-05-18	FMCG049		67	New batch received
+SI-187	2026-05-21	FMCG028		48	Monthly replenishment
+SI-188	2026-05-21	FMCG116		72	Bulk purchase
+SI-189	2026-05-21	FMCG057		146	Monthly replenishment
+SI-190	2026-05-22	FMCG047		50	Regular restock
+SI-191	2026-05-22	FMCG002		78	Supplier delivery
+SI-192	2026-05-22	FMCG040		163	Monthly replenishment
+SI-193	2026-05-22	FMCG075		245	
+SI-194	2026-05-23	FMCG083		33	Emergency restock
+SI-195	2026-05-24	FMCG105		246	Promotional stock
+SI-196	2026-05-24	FMCG008		62	
+SI-197	2026-05-25	FMCG063		57	New batch received
+SI-198	2026-05-25	FMCG069		190	
+SI-199	2026-05-27	FMCG106		59	New batch received
+SI-200	2026-05-28	FMCG024		238	New batch received
+SI-201	2026-05-28	FMCG054		93	Seasonal stock
+SI-202	2026-05-28	FMCG025		87	Urgent restock
+SI-203	2026-05-28	FMCG051		65	New batch received
+SI-204	2026-05-30	FMCG099		57	New batch received
+SI-205	2026-05-31	FMCG025		89	Seasonal stock
+SI-206	2026-06-01	FMCG011		104	New batch received
+SI-207	2026-06-02	FMCG014		53	Urgent restock
+SI-208	2026-06-03	FMCG004		136	Promotional stock
+SI-209	2026-06-04	FMCG065		150	New batch received
+SI-210	2026-06-07	FMCG017		175	
+SI-211	2026-06-07	FMCG008		64	New batch received
+SI-212	2026-06-10	FMCG022		68	Seasonal stock
+SI-213	2026-06-10	FMCG108		39	Monthly replenishment
+SI-214	2026-06-11	FMCG083		34	Monthly replenishment
+SI-215	2026-06-13	FMCG006		40	Supplier delivery
+SI-216	2026-06-13	FMCG035		44	Urgent restock
+SI-217	2026-06-13	FMCG043		231	Monthly replenishment
+SI-218	2026-06-16	FMCG056		150	New batch received
+SI-219	2026-06-18	FMCG009		47	Seasonal stock
+SI-220	2026-06-19	FMCG011		103	Weekly delivery
+SI-221	2026-06-20	FMCG044		82	Weekly delivery
+SI-222	2026-06-23	FMCG044		82	New batch received
+SI-223	2026-06-24	FMCG044		82	Regular restock
+SI-224	2026-06-25	FMCG018		92	Seasonal stock
+SI-225	2026-06-25	FMCG016		81	
+SI-226	2026-06-26	FMCG112		55	New batch received
+SI-227	2026-06-26	FMCG029		100	Weekly delivery
+SI-228	2026-06-27	FMCG057		146	Urgent restock
+SI-229	2026-06-28	FMCG077		85	Bulk purchase
+SI-230	2026-06-28	FMCG060		91	Supplier delivery
+SI-231	2026-06-29	FMCG113		205	Monthly replenishment
+SI-232	2026-06-30	FMCG113		206	Promotional stock
+SI-233	2026-06-30	FMCG095		101	Seasonal stock
