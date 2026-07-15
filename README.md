@@ -63,7 +63,7 @@ The calculation layer that turns two separate transaction logs into one live sto
 ---
 
 ### Sheet 5 — Inventory Health   
-![Inventory Health](05%20-%20Inventory%20Health.png)   
+![Inventory Health](05%20-%20Inventory%20Health.jpg)   
 
 The decision layer — the sheet a manager would actually check every morning. It classifies every product into one of four color-coded health statuses using a single nested formula:   
 
