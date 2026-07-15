@@ -31,14 +31,14 @@ Every other sheet references this table by Product ID, so updating a threshold o
 ---
 
 ### Sheet 2 — Stock In   
-![Stock In](02-Stock_In.png)   
+![Stock In](02%20-%20Stock%20In.png)  
 
 A transaction log of every restock event — 781 records covering Stock In ID, Date, Product ID, Product Name, Quantity In, and Remarks (e.g. *"Urgent restock," "Bulk purchase," "Seasonal stock"*).   
 
 ---
 
 ### Sheet 3 — Stock Out   
-![Stock Out](03-Stock_Out.png)   
+![Stock Out](03%20-%20Stock%20Out.png)  
 
 A transaction log of every outgoing movement — 313 records covering Stock Out ID, Date, Product ID, Product Name, Quantity Out, and Remarks (e.g. *"Wholesale order," "Walk-in sale," "Promotional sale"*).   
 
@@ -47,7 +47,7 @@ Both Stock In and Stock Out are structured as raw, chronological logs — no cal
 ---
 
 ### Sheet 4 — Current Inventory   
-![Current Inventory](04-Current_Inventory.png)   
+![Current Inventory](04%20-%20Current%20Inventory.png)  
 
 The calculation layer that turns two separate transaction logs into one live stock position per product:   
 
@@ -63,7 +63,7 @@ The calculation layer that turns two separate transaction logs into one live sto
 ---
 
 ### Sheet 5 — Inventory Health   
-![Inventory Health](05-Inventory_Health.png)   
+![Inventory Health](05%20-%20Inventory%20Health.png)   
 
 The decision layer — the sheet a manager would actually check every morning. It classifies every product into one of four color-coded health statuses using a single nested formula:   
 
