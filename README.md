@@ -17,7 +17,7 @@ This project simulates a lightweight triage system for that exact problem: it in
 This project is built as a connected, single-source-of-truth system across five sheets — each with a distinct responsibility, moving from raw master data to actionable insight.
 
 ### Sheet 1 — Products
-![Products](01-Products.png)
+![Products](01-Products.png) 
 
 The master product catalog — 116 FMCG products, each with:
 
