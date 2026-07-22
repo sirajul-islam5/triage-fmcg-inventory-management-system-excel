@@ -67,8 +67,6 @@ The calculation layer that turns two separate transaction logs into one live sto
 
 The decision layer — the sheet a manager would actually check every morning. It classifies every product into one of four color-coded health statuses using a single nested formula.    
 
-```
-
 - **Dead Stock** — hasn't sold in longer than its own Dead Stock Days threshold, regardless of how much stock remains   
 - **Reorder Now** — current stock has dropped to or below its reorder threshold   
 - **Overstocked** — current stock is more than 3× its reorder threshold   
