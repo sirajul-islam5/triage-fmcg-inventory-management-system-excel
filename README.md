@@ -1,10 +1,10 @@
-# 📦 Triage — FMCG Inventory Management System (Excel)   
+# Triage — FMCG Inventory Management System (Excel)   
 
 A formula-based inventory tracking and health-monitoring system built entirely in Excel. Instead of manually watching stock levels across dozens of SKUs, this workbook automatically pulls Stock In/Out records, calculates live stock levels, and flags every product as Healthy, Reorder Now, Overstocked, or Dead Stock — all without a single manual calculation.    
 
 ---
 
-## 📌 Project Overview   
+## Project Overview   
 
 Small FMCG (Fast-Moving Consumer Goods) businesses juggle hundreds of products moving in and out daily, and the real challenge isn't recording transactions — it's knowing, at a glance, *which products actually need attention right now*. A product sitting at 300 units isn't automatically "fine," and a product at 10 units isn't automatically "urgent" — it depends on its own reorder threshold and how recently it's been selling.   
 
@@ -12,7 +12,7 @@ This project simulates a lightweight triage system for that exact problem: it in
 
 ---
 
-## 🗂️ 5-Sheet Architecture   
+## 5-Sheet Architecture   
 
 This project is built as a connected, single-source-of-truth system across five sheets — each with a distinct responsibility, moving from raw master data to actionable insight.   
 
@@ -65,19 +65,14 @@ The calculation layer that turns two separate transaction logs into one live sto
 ### Sheet 5 — Inventory Health   
 ![Inventory Health](05%20-%20Inventory%20Health.jpg)   
 
-The decision layer — the sheet a manager would actually check every morning. It classifies every product into one of four color-coded health statuses using a single nested formula:   
+The decision layer — the sheet a manager would actually check every morning. It classifies every product into one of four color-coded health statuses using a single nested formula.    
 
 ```
-=IF(TODAY()-LastStockOutDate > DeadStockDays, "⚫ Dead Stock",
-  IF(CurrentStock <= ReorderThreshold, "🔴 Reorder Now",
-    IF(CurrentStock > ReorderThreshold*3, "🟡 Overstocked",
-      "🟢 Healthy")))   
-```
 
-- **⚫ Dead Stock** — hasn't sold in longer than its own Dead Stock Days threshold, regardless of how much stock remains   
-- **🔴 Reorder Now** — current stock has dropped to or below its reorder threshold   
-- **🟡 Overstocked** — current stock is more than 3× its reorder threshold   
-- **🟢 Healthy** — everything else   
+- **Dead Stock** — hasn't sold in longer than its own Dead Stock Days threshold, regardless of how much stock remains   
+- **Reorder Now** — current stock has dropped to or below its reorder threshold   
+- **Overstocked** — current stock is more than 3× its reorder threshold   
+- **Healthy** — everything else   
 
 Key formulas used to build this:
 - **`MAXIFS`** finds each product's most recent Stock Out date, which powers the dead-stock check   
@@ -87,23 +82,23 @@ Key formulas used to build this:
 
 ---
 
-## 🧮 Sample Result Walkthrough   
+## Sample Result Walkthrough   
 
 Looking at a slice of the Beverages category on the Inventory Health sheet:   
 
 | Product | Current Stock | Reorder Threshold | Status |
 |---|---|---|---|
-| Pran UP2 Mango Drink | 16 | 32 | 🔴 Reorder Now |
-| Red Bull 250ml | 10 | 44 | 🔴 Reorder Now |
-| 7Up 500ml | 20 | 41 | 🔴 Reorder Now |
-| RC Cola 500ml | 103 | 36 | 🟢 Healthy |
-| Coca-Cola 500ml | 22 | 50 | ⚫ Dead Stock |
+| Pran UP2 Mango Drink | 16 | 32 | Reorder Now |
+| Red Bull 250ml | 10 | 44 | Reorder Now |
+| 7Up 500ml | 20 | 41 | Reorder Now |
+| RC Cola 500ml | 103 | 36 | Healthy |
+| Coca-Cola 500ml | 22 | 50 | Dead Stock |
 
 Coca-Cola sits below its threshold too, but because it hasn't had a Stock Out logged within its Dead Stock Days window, it's flagged as Dead Stock instead of Reorder Now — the formula's `IF` order deliberately checks staleness *before* checking stock level, since a stale product needs a different action (investigate demand) than a low-stock one (just reorder).   
 
 ---
 
-## 🛠️ Excel Skills & Features Used   
+## Excel Skills & Features Used   
 
 | Feature | Purpose |
 |---|---|
@@ -117,7 +112,7 @@ Coca-Cola sits below its threshold too, but because it hasn't had a Stock Out lo
 
 ---
 
-## 💡 Key Learnings   
+## Key Learnings   
 
 - Designing a pipeline sheet-by-sheet, where raw logs (Stock In/Out) stay untouched and all logic lives downstream in calculation and decision layers   
 - Using `SUMIFS` across two separate transaction tables to derive a single live metric (Current Stock) instead of storing it as static data   
@@ -127,7 +122,7 @@ Coca-Cola sits below its threshold too, but because it hasn't had a Stock Out lo
  
 ---
 
-## 🚀 How to Use   
+## How to Use   
 
 1. Download the `Triage_FMCG_Inventory_Management_System.xlsx` file   
 2. Open it in Microsoft Excel   
@@ -138,7 +133,7 @@ Coca-Cola sits below its threshold too, but because it hasn't had a Stock Out lo
 
 ---
 
-## 👤 Author
+## Author
 
 **Md. Sirajul Islam**
 - [linkedin.com/in/md-sirajul-islam57](https://linkedin.com/in/md-sirajul-islam57)   
@@ -146,7 +141,7 @@ Coca-Cola sits below its threshold too, but because it hasn't had a Stock Out lo
 
 ---
 
-## 📄 License   
+## License   
 
 This project is open source and available under the [MIT License](LICENSE).   
 
