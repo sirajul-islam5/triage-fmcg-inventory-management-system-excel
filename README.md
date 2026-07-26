@@ -1,6 +1,6 @@
 # Triage — FMCG Inventory Management System (Excel)   
 
-A formula-based inventory tracking and health-monitoring system built entirely in Excel. Instead of manually watching stock levels across dozens of SKUs, this workbook automatically pulls Stock In/Out records, calculates live stock levels, and flags every product as Healthy, Reorder Now, Overstocked, or Dead Stock — all without a single manual calculation.    
+A formula-based inventory tracking and health-monitoring system built entirely in Excel. Instead of manually watching stock levels across dozens of SKUs, this workbook automatically pulls Stock In/Out records, calculates live stock levels, and flags every product as Healthy, Reorder Now, Overstocked, or Dead Stock — all without a single manual calculation.     
 
 ---
 
